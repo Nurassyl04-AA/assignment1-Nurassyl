@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1b2c3d4-1111-4000-8000-000000000001",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 89.99,
+    "inStock": true,
+    "createdAt": "2026-12-10T09:00:00.000Z",
+    "updatedAt": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-2222-4000-8000-000000000002",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 34.5,
+    "inStock": true,
+    "createdAt": "2026-12-11T10:30:00.000Z",
+    "updatedAt": "2026-12-11T10:30:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-3333-4000-8000-000000000003",
+    "name": "Ergonomic Desk Chair",
+    "category": "Furniture",
+    "price": 249.0,
+    "inStock": false,
+    "createdAt": "2026-12-12T12:15:00.000Z",
+    "updatedAt": "2026-12-12T12:15:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-4444-4000-8000-000000000004",
+    "name": "Clean Code Book",
+    "category": "Books",
+    "price": 42.0,
+    "inStock": true,
+    "createdAt": "2026-12-13T14:45:00.000Z",
+    "updatedAt": "2026-12-13T14:45:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-5555-4000-8000-000000000005",
+    "name": "Ceramic Coffee Mug",
+    "category": "Home",
+    "price": 12.99,
+    "inStock": true,
+    "createdAt": "2026-12-14T16:20:00.000Z",
+    "updatedAt": "2026-12-14T16:20:00.000Z"
+  }
+]

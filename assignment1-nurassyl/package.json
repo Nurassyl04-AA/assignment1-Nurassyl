@@ -1,0 +1,12 @@
+{
+  "name": "assignment1-nurassyl-products-api",
+  "version": "1.0.0",
+  "description": "REST-style Products JSON API built with pure Node.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

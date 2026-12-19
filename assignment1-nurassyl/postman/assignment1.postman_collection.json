@@ -1,0 +1,117 @@
+{
+  "info": {
+    "name": "Assignment 1 - Products API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. GET / (API Info)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/"
+      }
+    },
+    {
+      "name": "2. GET /api/products (List All)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/products"
+      }
+    },
+    {
+      "name": "3. GET /api/products?category=electronics (Filter)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/products?category=electronics"
+      }
+    },
+    {
+      "name": "4. GET /api/products/:id (Get One)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/products/a1b2c3d4-1111-4000-8000-000000000001"
+      }
+    },
+    {
+      "name": "5. POST /api/products (Create)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"USB-C Hub\",\n  \"category\": \"Electronics\",\n  \"price\": 29.99,\n  \"inStock\": true\n}"
+        },
+        "url": "http://localhost:3000/api/products"
+      }
+    },
+    {
+      "name": "6. PUT /api/products/:id (Replace)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Mechanical Keyboard Pro\",\n  \"category\": \"Electronics\",\n  \"price\": 129.99,\n  \"inStock\": false\n}"
+        },
+        "url": "http://localhost:3000/api/products/a1b2c3d4-1111-4000-8000-000000000001"
+      }
+    },
+    {
+      "name": "7. PATCH /api/products/:id (Partial Update)",
+      "request": {
+        "method": "PATCH",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"price\": 79.99\n}"
+        },
+        "url": "http://localhost:3000/api/products/a1b2c3d4-1111-4000-8000-000000000001"
+      }
+    },
+    {
+      "name": "8. DELETE /api/products/:id (Delete)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/products/a1b2c3d4-5555-4000-8000-000000000005"
+      }
+    },
+    {
+      "name": "Error 1: Invalid JSON (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{ invalid json"
+        },
+        "url": "http://localhost:3000/api/products"
+      }
+    },
+    {
+      "name": "Error 2: Validation Error (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"category\": \"Electronics\",\n  \"price\": -5,\n  \"inStock\": \"yes\"\n}"
+        },
+        "url": "http://localhost:3000/api/products"
+      }
+    },
+    {
+      "name": "Error 3: Not Found (404)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/products/non-existent-id"
+      }
+    },
+    {
+      "name": "Error 4: Method Not Allowed (405)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/products"
+      }
+    }
+  ]
+}
