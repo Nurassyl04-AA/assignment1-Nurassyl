@@ -4,7 +4,7 @@
 - **Group:** SE-2532
 - **Student ID last digit:** 4 (from 252924)
 - **Variant:** 4 — Products (`/api/products`), filter by `category`
-
+- **github** https://github.com/Nurassyl04-AA/assignment1-Nurassyl
 ## Install and Run
 
 ```bash
